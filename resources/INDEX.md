@@ -47,11 +47,25 @@ HKU course materials (K.P. WAT). Dropped 2026-11-24.
 
 Old path `resources/SDST2601A/` in this repo is a redirect stub only.
 
+## Caltech LFD (Learning From Data)
+
+Yaser S. Abu-Mostafa, Caltech 2012. Markdown transcriptions of Lectures 1–5 with bilingual (EN/ZH) explanatory sentences.
+
+| Path | Type | Notes |
+|------|------|-------|
+| resources/Caltech-LFD/README.md | catalog | Overview |
+| resources/Caltech-LFD/lecture-01.md | lecture | The Learning Problem |
+| resources/Caltech-LFD/lecture-02.md | lecture | Is Learning Feasible? |
+| resources/Caltech-LFD/lecture-03.md | lecture | Linear Models I |
+| resources/Caltech-LFD/lecture-04.md | lecture | Error and Noise |
+| resources/Caltech-LFD/lecture-05.md | lecture | Training versus Testing |
+
 ## Human drops
 
 | Date | What | Stored path | Indexed by |
 |------|------|-------------|------------|
 | 2026-11-24 | SDST2601A full chapter set + distribution tables + cookbook | **Probability/course/SDST2601A/** (canonical) | learn-library-1 (dialog-2026-11-24-A) |
+| 2026-12-01 | Caltech LFD Lectures 1–5 Markdown | resources/Caltech-LFD/ | this dialog |
 
 ## How to add
 
